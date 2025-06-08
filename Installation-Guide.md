@@ -1,5 +1,5 @@
 1️⃣ Set Up the Dummy Switch (Optional)
-If you don’t have a heater or dehumidifier, you need a Dummy Switch as a placeholder to prevent errors.
+If you don’t have a heater or dehumidifier, humidifier or cooler you need a Dummy Switch as a placeholder to prevent errors.
 
 Create a Dummy Switch in configuration.yaml
 Open Home Assistant.
